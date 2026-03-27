@@ -19,7 +19,6 @@
              +  where 5.5 = convert_to_integer('5.5')
 
 
-<<<<<<< HEAD
 **anadido v2**: se solucionaron errores en functions.py
 
 **corregido**: def add entregaba un str
@@ -27,6 +26,13 @@
                def get_element sumaba +1 el index
                def convert_to_integer devolvia un float no un int
             
-=======
-**anadido v2**: se solucionaron errores en functions.py 
->>>>>>> 55557ea8bd77851656332e9351e6238ceb0981a4
+**anadido v2**: se solucionaron errores en functions.py
+
+**corregido**: def add entregaba un str
+               def divide sumaba +1 el denominador
+               def get_element sumaba +1 el index
+               def convert_to_integer devolvia un float no un int
+            
+            ![alt text](image.png)
+
+ 
